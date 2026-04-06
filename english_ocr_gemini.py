@@ -11,7 +11,7 @@ Supported input formats:
 
 API key — supply in one of two ways (first found wins):
     1. CLI flag : --api-key  YOUR_KEY
-    2. Env var  : GEMINI_API_KEY=YOUR_KEY  (or in a .env file)
+    2. Env var  : GEMINI_API_KEY=YOUR_KEY  (from backend/.env)
 
 Usage:
     python english_ocr_gemini.py <path_to_pdf_or_image>
@@ -47,7 +47,7 @@ from PIL import Image
 
 try:
     from dotenv import load_dotenv
-    load_dotenv(Path(__file__).parent / ".env")
+    load_dotenv(Path(__file__).parent / "backend" / ".env")
 except ImportError:
     pass  # python-dotenv is optional
 
@@ -258,7 +258,7 @@ def main():
     if not api_key or api_key.strip() == "your_api_key_here":
         print(
             "[ERROR] Gemini API key not set.\n"
-            "        Create a .env file in the project folder with:\n"
+            "        Add/update backend/.env with:\n"
             "            GEMINI_API_KEY=your_actual_key\n"
             "        Or pass it directly:  --api-key YOUR_KEY\n"
             "        Get a free key at: https://aistudio.google.com/app/apikey",

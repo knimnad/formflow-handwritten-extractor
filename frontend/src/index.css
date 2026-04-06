@@ -18,22 +18,22 @@
   }
   .field-input {
     @apply w-full rounded border border-gray-300 bg-white px-3 py-2 text-sm text-gray-800
-           placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-amana-blue
+           placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-blue
            focus:border-transparent transition-colors;
   }
   .field-input-filled {
     @apply w-full rounded border border-gray-300 bg-white px-3 py-2 text-sm text-gray-900
            font-medium placeholder-gray-400 focus:outline-none focus:ring-2
-           focus:ring-amana-blue focus:border-transparent transition-colors;
+           focus:ring-brand-blue focus:border-transparent transition-colors;
   }
   .field-input-empty {
     @apply w-full rounded border border-gray-200 bg-gray-50 px-3 py-2 text-sm text-gray-800
-           placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-amana-blue
+           placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-blue
            focus:border-transparent transition-colors;
   }
   .field-textarea {
     @apply w-full rounded border border-gray-300 bg-white px-3 py-2 text-sm text-gray-800
-           placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-amana-blue
+           placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-brand-blue
            focus:border-transparent transition-colors resize-none;
   }
 
@@ -49,7 +49,7 @@
 
   /* ── Buttons ──────────────────────────────────────────────── */
   .btn-primary {
-    @apply bg-amana-green hover:bg-amana-green-dark text-white font-semibold px-8 py-2.5
+    @apply bg-brand-green hover:bg-brand-green-dark text-white font-semibold px-8 py-2.5
            rounded transition-colors disabled:opacity-50 disabled:cursor-not-allowed;
   }
   .btn-secondary {

@@ -4,7 +4,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        amana: {
+        brand: {
           green: '#6da82a',
           'green-dark': '#5a8f1f',
           blue: '#00a0e3',

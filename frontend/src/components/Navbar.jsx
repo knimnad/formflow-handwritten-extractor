@@ -12,12 +12,12 @@ export default function Navbar() {
 
         {/* Centre — brand */}
         <div className="flex items-center gap-2 select-none">
-          <span className="font-bold text-amana-green text-lg tracking-tight">
-            Amana Takaful
+          <span className="font-bold text-brand-green text-lg tracking-tight">
+            FormFlow
           </span>
           <span className="hidden sm:block text-gray-300 text-base">|</span>
           <span className="hidden sm:block text-gray-500 text-sm font-medium">
-            Form OCR
+            Claim Form OCR
           </span>
         </div>
 
@@ -29,7 +29,7 @@ export default function Navbar() {
 
           <button className="relative p-2 rounded hover:bg-gray-100 transition-colors">
             <Bell size={20} className="text-gray-600" />
-            <span className="absolute top-1.5 right-1.5 w-4 h-4 bg-amana-green text-white
+            <span className="absolute top-1.5 right-1.5 w-4 h-4 bg-brand-green text-white
                              text-[9px] font-bold rounded-full flex items-center justify-center
                              leading-none">
               1

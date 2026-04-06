@@ -14,11 +14,9 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 
-# Load .env — try backend/ directory first, then workspace root as fallback
+# Load backend-local .env only
 _env_path = Path(__file__).resolve().parent / ".env"
 load_dotenv(_env_path, override=True)
-# Also load root-level .env (does not override already-set values)
-load_dotenv(Path(__file__).resolve().parent.parent / ".env")
 print(f"[ENV] GEMINI_API_KEY loaded: {bool(os.getenv('GEMINI_API_KEY'))}")
 
 from fastapi import FastAPI, File, Form, HTTPException, UploadFile
@@ -32,8 +30,8 @@ from forms.motor_onsite_claim_form import MOTOR_ONSITE_FIELDS
 
 # ---------------------------------------------------------------------------
 app = FastAPI(
-    title="Insurance Form OCR API",
-    description="Extracts handwritten fields from Amana Takaful insurance forms",
+    title="Claim Form OCR API",
+    description="Extracts handwritten fields from claim forms",
     version="1.0.0",
 )
 

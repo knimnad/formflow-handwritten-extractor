@@ -150,7 +150,7 @@ export default function UploadPage() {
       <div className="mb-6">
         <h1 className="text-2xl font-bold text-gray-900">Extract Handwritten Form Data</h1>
         <p className="text-sm text-gray-500 mt-1">
-          Upload a photo or scan of a filled insurance form. The AI will read the handwritten
+          Upload a photo or scan of a filled claim form. The AI will read the handwritten
           answers and map them to each question automatically.
         </p>
       </div>
@@ -193,7 +193,7 @@ export default function UploadPage() {
                   className={`flex items-center gap-3 p-2.5 rounded border cursor-pointer
                     transition-colors ${
                       selectedModel === m.id
-                        ? 'border-amana-blue bg-blue-50'
+                        ? 'border-brand-blue bg-blue-50'
                         : 'border-gray-200 hover:border-gray-300 bg-white'
                     }`}
                 >
@@ -203,7 +203,7 @@ export default function UploadPage() {
                     value={m.id}
                     checked={selectedModel === m.id}
                     onChange={() => setSelectedModel(m.id)}
-                    className="accent-amana-blue shrink-0"
+                    className="accent-brand-blue shrink-0"
                   />
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center gap-2 flex-wrap">
@@ -264,14 +264,14 @@ export default function UploadPage() {
             className={`border-2 border-dashed rounded-lg py-14 px-6 flex flex-col items-center
               justify-center cursor-pointer transition-colors select-none ${
                 dragging
-                  ? 'border-amana-blue bg-blue-50'
-                  : 'border-gray-300 hover:border-amana-blue hover:bg-blue-50/30'
+                  ? 'border-brand-blue bg-blue-50'
+                  : 'border-gray-300 hover:border-brand-blue hover:bg-blue-50/30'
               }`}
           >
             <Upload
               size={40}
               className={`mb-3 transition-colors ${
-                dragging ? 'text-amana-blue' : 'text-gray-400'
+                dragging ? 'text-brand-blue' : 'text-gray-400'
               }`}
             />
             <p className="text-sm font-medium text-gray-600 text-center">
@@ -323,7 +323,7 @@ export default function UploadPage() {
               />
             </div>
             <div className="flex items-center gap-2 mt-3 px-1">
-              <FileImage size={15} className="text-amana-green shrink-0" />
+              <FileImage size={15} className="text-brand-green shrink-0" />
               <span className="text-sm text-gray-700 truncate font-medium">{file?.name}</span>
               <span className="text-xs text-gray-400 ml-auto shrink-0">
                 {file ? (file.size / 1024).toFixed(1) + ' KB' : ''}
@@ -346,7 +346,7 @@ export default function UploadPage() {
       <div className="flex items-center justify-between pb-4">
         <p className="text-xs text-gray-400">
           {file ? (
-            <span className="flex items-center gap-1 text-amana-green">
+            <span className="flex items-center gap-1 text-brand-green">
               <CheckCircle size={13} /> Image ready
             </span>
           ) : (
@@ -359,7 +359,7 @@ export default function UploadPage() {
           className={`flex items-center gap-2 px-8 py-2.5 rounded font-semibold text-sm
             transition-colors ${
               canExtract
-                ? 'bg-amana-green hover:bg-amana-green-dark text-white shadow-sm'
+                ? 'bg-brand-green hover:bg-brand-green-dark text-white shadow-sm'
                 : 'bg-gray-200 text-gray-400 cursor-not-allowed'
             }`}
         >

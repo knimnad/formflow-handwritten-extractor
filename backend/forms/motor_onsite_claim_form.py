@@ -1,7 +1,7 @@
 """
 Motor Onsite Claim Form — field schema
 ========================================
-Based on the Amana Takaful PLC Motor Onsite Claim Form (WPLK-0093 style).
+Based on a proprietary motor onsite claim form layout.
 """
 
 MOTOR_ONSITE_FIELDS: list[dict] = [
@@ -203,6 +203,6 @@ MOTOR_ONSITE_FIELDS: list[dict] = [
         "label": "Name of the Assessor",
         "section": "Assessor Details",
         "type": "text",
-        "description": "Name of the Amana Takaful assessor who inspected the vehicle",
+        "description": "Name of the assessor who inspected the vehicle",
     },
 ]

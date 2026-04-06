@@ -41,7 +41,7 @@ export default function PreviewPage() {
     return (
       <div className="max-w-3xl mx-auto">
         <div className="card flex flex-col items-center py-20 text-center">
-          <CheckCircle2 size={72} className="text-amana-green mb-5" />
+          <CheckCircle2 size={72} className="text-brand-green mb-5" />
           <h2 className="text-2xl font-bold text-gray-900 mb-2">Data Ready</h2>
           <p className="text-gray-500 mb-1">
             <strong>{filledCount}</strong> fields extracted from{' '}
@@ -74,7 +74,7 @@ export default function PreviewPage() {
               Extracted with <strong>{modelLabel}</strong>
             </span>
             <span className="text-gray-300">•</span>
-            <span className="text-amana-green font-semibold">
+            <span className="text-brand-green font-semibold">
               {filledCount} / {fields.length} fields filled
             </span>
           </p>

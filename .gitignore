@@ -1,12 +1,35 @@
-.env
+# Secrets and local environment file
+backend/.env
+
+# Credentials and key material
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*service_account*.json
+*credentials*.json
+
+# Python cache/artifacts
 __pycache__/
 *.pyc
-*.txt
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
 
 # Frontend dependencies/build output
 frontend/node_modules/
 frontend/dist/
 
-# Runtime logs and caches
+# Runtime logs and generated telemetry
 backend/logs/*.csv
 *.log
+
+# Local output files
+*.txt

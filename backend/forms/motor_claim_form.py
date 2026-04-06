@@ -1,7 +1,7 @@
 """
 Motor Claim Form — field schema
 ================================
-Based on the Amana Takaful PLC Motor Claim Form layout.
+Based on a proprietary motor claim form layout.
 Each field dict travels all the way to the frontend, so every
 key here is reflected as a label + editable input on the preview page.
 
